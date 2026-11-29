@@ -1,10 +1,10 @@
 # Ahnaf MNM - Portfolio
 
-Personal portfolio website for **Mohomad Najeel Mohomad Ahnaf**, a Computer Engineering student and Software Engineering Intern at the Sri Lanka Ports Authority (SLPA).
+Personal portfolio website for **Mohomad Najeel Mohomad Ahnaf**, a Computer Engineering student who completed a Software Engineering Internship at the Sri Lanka Ports Authority (SLPA).
 
 ## Contents
 
-- `portfolio.html` - Single-page portfolio website
+- `index.html` - Single-page portfolio website
 - `Logo.png` - Personal logo used in the browser tab and loading screen
 
 ## Features
@@ -19,13 +19,13 @@ Personal portfolio website for **Mohomad Najeel Mohomad Ahnaf**, a Computer Engi
 
 ## Run Locally
 
-No build tools or dependencies are required. Open `portfolio.html` directly in a browser, or serve the folder with any static web server:
+No build tools or dependencies are required. Open `index.html` directly in a browser, or serve the folder with any static web server:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000/portfolio.html`.
+Then visit `http://localhost:8000/`.
 
 ## Technologies
 
